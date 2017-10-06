@@ -74,3 +74,15 @@ v1.7.5
 v1.7.6
 ----
 - Fix crashes in HttpConnection: http://crashes.to/s/d335e1fc6a7, http://crashes.to/s/3cdaa402bd5
+
+v1.7.7
+----
+Properly queue HTTP calls. Make sure connect runs before all other events. Eliminate duplicate calls.
+
+v1.7.8
+----
+Encode POST params
+
+v1.7.9
+----
+Add App Device User Agent params
