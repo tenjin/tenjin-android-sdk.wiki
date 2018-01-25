@@ -86,3 +86,13 @@ Encode POST params
 v1.7.9
 ----
 Add App Device User Agent params
+
+v1.8.0 - v1.8.2
+----
+Bug fixes:
+- Fix double encoding
+- Clean up parameters
+
+v1.8.3
+----
+Added support for Google Play Install Referrer: https://developer.android.com/google/play/installreferrer/library.html
