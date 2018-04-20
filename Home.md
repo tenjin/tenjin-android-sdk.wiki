@@ -96,3 +96,7 @@ Bug fixes:
 v1.8.3
 ----
 Added support for Google Play Install Referrer: https://developer.android.com/google/play/installreferrer/library.html
+
+v1.8.4
+----
+- Added GDPR Support
