@@ -100,3 +100,7 @@ Added support for Google Play Install Referrer: https://developer.android.com/go
 v1.8.4
 ----
 - Added GDPR Support
+
+v1.8.5
+----
+- Update GDPR Support
