@@ -104,3 +104,7 @@ v1.8.4
 v1.8.5
 ----
 - Update GDPR Support
+
+v1.8.6
+----
+- Fix GDPR Bug
